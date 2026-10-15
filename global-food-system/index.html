@@ -115,15 +115,16 @@ figcaption a { color: var(--accent); }
 
 /* control bar */
 .bar { flex: none; height: 56px; display: flex; align-items: center; gap: 10px; padding-bottom: env(safe-area-inset-bottom, 0px); }
-.bar button { font: 600 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--chip); border: 1px solid var(--line);
-  border-radius: 4px; height: 36px; padding: 0 14px; cursor: pointer; }
-.bar button:hover { border-color: var(--accent); }
+.bar button, .bar a.home { font: 600 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--chip); border: 1px solid var(--line);
+  border-radius: 4px; height: 36px; padding: 0 14px; cursor: pointer; display: inline-flex; align-items: center; gap: .4em; text-decoration: none; flex: none; }
+.bar button:hover, .bar a.home:hover { border-color: var(--accent); }
+.bar a.home { margin-right: 6px; }
 .bar button:disabled { opacity: .4; cursor: default; }
 .bar .count { font: 500 14px/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 5.5em; text-align: center; }
 .bar .title { flex: 1; min-width: 0; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .progress { position: absolute; left: 0; right: 0; top: 0; height: 3px; background: transparent; }
 .progress i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
-@media (max-width: 640px) { .bar .title, .bar .opt { display: none; } .bar { justify-content: space-between; } }
+@media (max-width: 640px) { .bar .title, .bar .opt, .bar .lbl { display: none; } .bar { justify-content: space-between; gap: 6px; } .bar button, .bar a.home { padding: 0 12px; } .bar a.home { margin-right: 0; } }
 :focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
 
 /* overview */
@@ -139,6 +140,8 @@ figcaption a { color: var(--accent); }
 .ov-list .is-part button { background: var(--hero-bg); color: var(--hero-fg); }
 .ov-list .is-part b { color: var(--hero-signal); }
 .ov-note { max-width: 1100px; margin: 22px auto 0; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.ov-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.ov-head .ov-home { display: inline-flex; align-items: center; text-decoration: none; font: 600 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--chip); border: 1px solid var(--line); border-radius: 4px; height: 36px; padding: 0 14px; }
 .ov-head button { font: 600 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--chip); border: 1px solid var(--line); border-radius: 4px; height: 36px; padding: 0 14px; cursor: pointer; }
 
 dialog.lb { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 94vh; overflow: visible; }
@@ -256,9 +259,10 @@ img { max-width: 100%; }
     </div>
   </div>
   <nav class="bar" aria-label="Slide controls">
-    <button type="button" id="prev" aria-label="Previous slide">← Prev</button>
+    <a class="home" href="../" aria-label="Back to all lectures">⌂ <span class="lbl">Home</span></a>
+    <button type="button" id="prev" aria-label="Previous slide">← <span class="lbl">Prev</span></button>
     <span class="count" id="count" aria-live="polite"></span>
-    <button type="button" id="next" aria-label="Next slide">Next →</button>
+    <button type="button" id="next" aria-label="Next slide"><span class="lbl">Next</span> →</button>
     <span class="title" id="cur-title"></span>
     <button type="button" id="ov-btn" aria-label="Show all slides">Slides</button>
     <button type="button" class="opt" id="fs-btn" aria-label="Toggle full screen">Full screen</button>
@@ -266,9 +270,9 @@ img { max-width: 100%; }
 </div>
 
 <div class="overview" id="overview" hidden>
-  <div class="ov-head"><h2>Global Food System Under Climate Change</h2><button type="button" id="ov-close">Close</button></div>
+  <div class="ov-head"><h2>Global Food System Under Climate Change</h2><span class="ov-actions"><a class="ov-home" href="../">⌂ All lectures</a><button type="button" id="ov-close">Close</button></span></div>
   <ol class="ov-list" id="ov-list"></ol>
-  <p class="ov-note">Keys: → / Space next, ← previous, Home / End, G slide list, F full screen. Click any image to enlarge it. Translated from the Mandarin slide deck “氣候變遷下的全球食物體系”.</p>
+  <p class="ov-note">Keys: → / Space next, ← previous, Home / End, G slide list, F full screen, H back to all lectures. Click any image to enlarge it. Translated from the Mandarin slide deck “氣候變遷下的全球食物體系”.</p>
 </div>
 
 <dialog class="lb" id="lightbox" aria-label="Enlarged image">
@@ -359,6 +363,7 @@ img { max-width: 100%; }
     else if (k === 'End') show(N - 1);
     else if (k === 'g' || k === 'G') openOv();
     else if (k === 'f' || k === 'F') document.getElementById('fs-btn').click();
+    else if (k === 'h' || k === 'H') location.href = '../';
   });
   let tx = null, ty = null;
   vp.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
