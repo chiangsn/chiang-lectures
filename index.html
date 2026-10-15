@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lectures by Shun-Nan Chiang</title>
+<meta name="description" content="English slide decks from lectures by Shun-Nan Chiang on just transition and the global food system under climate change.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=Public+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: short header, then one card per lecture in a responsive two-column grid. */
+:root {
+  --bg: #F4F6F5; --fg: #18201C; --muted: #58645E; --line: #D6DDD9; --card: #FFFFFF;
+  --accent: #0E6A4E; --signal: #B07A08;
+  --display: 'Newsreader', Georgia, serif; --body: 'Public Sans', system-ui, sans-serif; --mono: 'IBM Plex Mono', ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #0F1412; --fg: #E3E9E6; --muted: #95A39C; --line: #26302C; --card: #161D1A; --accent: #57C49A; --signal: #E8B83A; color-scheme: dark; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 400 1.0625rem/1.6 var(--body);
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+main { max-width: 64rem; margin: 0 auto; padding-block: clamp(2.5rem, 7vw, 5rem) 4rem; }
+.eyebrow { font: 600 .75rem/1.2 var(--mono); letter-spacing: .14em; text-transform: uppercase; color: var(--signal); }
+h1 { font: 500 clamp(2rem, 5vw, 3.2rem)/1.1 var(--display); margin: .6rem 0 .8rem; text-wrap: balance; }
+.who { color: var(--muted); margin: 0 0 2.6rem; max-width: 40rem; }
+.who strong { color: var(--fg); font-weight: 600; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 1.4rem; }
+a.card { display: flex; flex-direction: column; min-width: 0; background: var(--card); border: 1px solid var(--line); border-radius: 6px; overflow: hidden; color: inherit; text-decoration: none; transition: border-color .15s, transform .15s; }
+a.card:hover { border-color: var(--accent); transform: translateY(-2px); }
+a.card:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+.thumb { aspect-ratio: 16 / 9; max-width: 100%; background: #0F2A21 center / cover no-repeat; }
+.body { padding: 1.2rem 1.3rem 1.4rem; display: grid; gap: .5rem; }
+.meta { font: 500 .72rem/1.2 var(--mono); letter-spacing: .08em; text-transform: uppercase; color: var(--accent); }
+h2 { font: 500 1.5rem/1.2 var(--display); margin: 0; text-wrap: balance; }
+.body p { margin: 0; color: var(--muted); font-size: .97rem; }
+.go { font: 600 .8rem/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin-top: .4rem; }
+footer { margin-top: 3rem; color: var(--muted); font-size: .85rem; }
+@media (prefers-reduced-motion: reduce) { a.card { transition: none; } a.card:hover { transform: none; } }
+</style>
+</head>
+<body>
+<main>
+  <div class="eyebrow">Lecture slides · English</div>
+  <h1>Lectures on climate, justice and food</h1>
+  <p class="who"><strong>Shun-Nan Chiang</strong>, Assistant Professor, International College of Innovation, National Chengchi University</p>
+
+  <div class="grid">
+    <a class="card" href="just-transition/">
+      <div class="thumb" style="background-image: url('just-transition/img/title_bg.webp')" role="img" aria-label="Grassland under a clear sky"></div>
+      <div class="body">
+        <span class="meta">57 slides</span>
+        <h2>What Is (and What Could Be) a Just Transition?</h2>
+        <p>A conceptual history of just transition, a framework for its many definitions, and what it means for Taiwan.</p>
+        <span class="go">Open slides →</span>
+      </div>
+    </a>
+    <a class="card" href="global-food-system/">
+      <div class="thumb" style="background-image: url('global-food-system/img/title_bg.webp')" role="img" aria-label="Landscape at dusk"></div>
+      <div class="body">
+        <span class="meta">96 slides</span>
+        <h2>The Global Food System under Climate Change</h2>
+        <p>The food system as a cause of climate change, as a system under impact, and as a source of solutions.</p>
+        <span class="go">Open slides →</span>
+      </div>
+    </a>
+  </div>
+
+  <footer>Use the arrow keys or swipe to move between slides. Press G for the slide list and F for full screen.</footer>
+</main>
+</body>
+</html>
