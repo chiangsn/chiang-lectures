@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>女性做為「解方」？</title>
+<meta name="description" content="女性做為「解方」？全球發展、營養政治與菲律賓的農食創新。江順楠於高師大性別所的演講投影片。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@600;700&family=IBM+Plex+Mono:wght@500;600&display=swap">
+<style>
+/* Layout: a 16:9 slide stage (portrait 9:15 on phones) scaled to fit the window,
+   with a slim control bar underneath. One slide visible at a time. */
+:root {
+  --bg:#FFFFFF; --fg:#1F2430; --muted:#5E6470; --accent:#2D5B9A; --signal:#E07020; --signal-soft:#FDF1E7; --signal-ink:#A8480C; --line:#DDE1E8; --panel:#EEF3FA; --panel-dim:#F4F6F9; --img-bg:#FFFFFF; --stamp-bg:#4A5568; --stamp-fg:#FFFFFF; --hero-bg:#22324A; --hero-fg:#F2F4F8; --hero-signal:#F5A35C; --frame:#E8EBF0; --chip:#F6F7F9;
+  --display: 'Noto Serif TC', 'Songti TC', 'PMingLiU', serif;
+  --body: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', system-ui, sans-serif;
+  --mono: 'IBM Plex Mono', 'Noto Sans TC', ui-monospace, monospace;
+  --W: 1280px; --H: 720px;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) { --bg:#13171E; --fg:#E6E8EC; --muted:#9BA3AF; --accent:#8FB0E8; --signal:#F28A3C; --signal-soft:#2B2016; --signal-ink:#F5B27A; --line:#2A303A; --panel:#1B2230; --panel-dim:#171C25; --img-bg:#F4F5F7; --stamp-bg:#3B4556; --stamp-fg:#FFFFFF; --hero-bg:#141D2C; --hero-fg:#E8ECF3; --hero-signal:#F5A35C; --frame:#0B0E13; --chip:#1A2029; color-scheme: dark; } }
+:root[data-theme="dark"] { --bg:#13171E; --fg:#E6E8EC; --muted:#9BA3AF; --accent:#8FB0E8; --signal:#F28A3C; --signal-soft:#2B2016; --signal-ink:#F5B27A; --line:#2A303A; --panel:#1B2230; --panel-dim:#171C25; --img-bg:#F4F5F7; --stamp-bg:#3B4556; --stamp-fg:#FFFFFF; --hero-bg:#141D2C; --hero-fg:#E8ECF3; --hero-signal:#F5A35C; --frame:#0B0E13; --chip:#1A2029; color-scheme: dark; }
+:root.portrait { --W: 720px; --H: 1180px; }
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+img { max-width: 100%; }
+html, body { height: 100%; }
+body { background: var(--frame); color: var(--fg); font-family: var(--body); margin: 0; overflow: hidden;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px)); }
+.app { height: 100%; display: flex; flex-direction: column; padding-block: 12px 0; }
+.viewport { flex: 1; min-height: 0; position: relative; overflow: hidden; }
+.stage { position: absolute; left: 50%; top: 50%; width: var(--W); height: var(--H); transform-origin: 0 0;
+  background: var(--bg); border-radius: 6px; box-shadow: 0 1px 2px rgba(0,0,0,.08), 0 12px 40px rgba(0,0,0,.12); overflow: hidden; }
+
+.slide { position: absolute; inset: 0; display: flex; flex-direction: column; padding: 50px 68px 48px; }
+.portrait .slide { padding: 48px 44px 52px; }
+.pgnum { position: absolute; right: 26px; bottom: 18px; font: 500 15px/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; }
+@media (prefers-reduced-motion: no-preference) { .slide.in { animation: fade .28s ease both; } }
+@keyframes fade { from { opacity: .35; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+
+/* content slides */
+.s-head { margin-bottom: 24px; flex: none; }
+.s-label { font: 600 17px/1.3 var(--body); letter-spacing: .08em; color: var(--accent); margin-bottom: 8px; }
+.s-head h2 { font: 600 40px/1.25 var(--display); margin: 0; text-wrap: balance; letter-spacing: .01em; max-width: 30em; }
+.portrait .s-head h2 { font-size: 36px; }
+.s-body { flex: 1; min-height: 0; display: grid; gap: 40px; }
+.l-split { grid-template-columns: minmax(0, 1fr) minmax(0, 1.08fr); }
+.l-split-wide { grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); }
+.l-split-narrow { grid-template-columns: minmax(0, .8fr) minmax(0, 1.3fr); }
+.l-text, .l-figs { grid-template-columns: minmax(0, 1fr); }
+.l-stack { grid-template-columns: minmax(0, 1fr); grid-template-rows: minmax(0, 1fr) auto; gap: 18px; }
+.l-stack .txt { order: 2; }
+.portrait .l-split, .portrait .l-split-wide, .portrait .l-split-narrow { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); gap: 26px; }
+.txt { --fs: 26px; font-size: var(--fs); line-height: 1.55; min-height: 0; overflow: hidden; }
+.l-text .txt { --fs: 28px; }
+.portrait .txt { --fs: 24px; }
+.txt > :first-child { margin-top: 0; }
+.txt > :last-child { margin-bottom: 0; }
+.txt p { margin: 0 0 .7em; }
+.txt .lead { font-size: 1.12em; }
+.txt .small { font-size: .62em; color: var(--muted); }
+.txt ul { margin: 0 0 .6em; padding-left: 1.05em; display: grid; gap: .3em; }
+.txt ul ul { margin: .25em 0 .1em; font-size: .84em; color: var(--muted); gap: .14em; }
+.txt li::marker { color: var(--signal); }
+ol.seq { margin: 0 0 .6em; padding-left: 1.6em; display: grid; gap: .55em; }
+ol.seq li { padding-left: .3em; }
+ol.seq li::marker { color: var(--accent); font: 600 1.15em var(--display); }
+ol.seq.cols2 { grid-template-columns: 1fr 1fr; column-gap: 2.6em; font-size: .8em; }
+.portrait ol.seq.cols2 { grid-template-columns: 1fr; }
+.callout { border-left: 4px solid var(--signal); padding: .2em 0 .2em .8em; margin: .8em 0; font-family: var(--display); font-weight: 600; }
+.stamp { background: var(--stamp-bg); color: var(--stamp-fg); border-radius: 8px; padding: .7em 1em; font: 600 1.05em/1.5 var(--display); margin: .4em 0 .8em; }
+.chips { display: flex; flex-wrap: wrap; gap: .45em; margin: .3em 0 .8em; }
+.chip { background: var(--signal); color: #fff; border-radius: 999px; padding: .3em .85em; font-size: .78em; font-weight: 600; }
+.panels { display: grid; gap: .6em; margin: .4em 0 .8em; }
+.panel { background: var(--panel); border-radius: 8px; padding: .6em .9em; font-weight: 600; color: var(--accent); }
+blockquote { margin: 0 0 .9em; font: 400 1.04em/1.5 var(--display); }
+blockquote p { margin: 0; }
+blockquote cite { display: block; margin-top: .35em; font: normal 500 .6em/1.3 var(--mono); color: var(--muted); }
+.compare { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.4fr); border-top: 1px solid var(--line); margin: .2em 0 .8em; }
+.cmp-k, .cmp-v { padding: .55em .6em .55em 0; border-bottom: 1px solid var(--line); }
+.cmp-k { font-weight: 600; color: var(--accent); }
+.portrait .compare { grid-template-columns: minmax(0, 1fr); }
+.flow { display: flex; flex-wrap: wrap; align-items: center; gap: .5em; margin: .5em 0 1em; }
+.flow .node { border: 2px solid var(--signal); border-radius: 6px; padding: .35em .7em; font-weight: 600; }
+.flow .node:last-child { background: var(--signal); color: #fff; }
+.flow .arrow { color: var(--signal); font-weight: 700; }
+
+/* cards */
+.cards { display: grid; grid-template-columns: repeat(var(--n), minmax(0, 1fr)); gap: 18px; margin: .3em 0 .9em; }
+.portrait .cards { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+.card { background: var(--panel); border-radius: 10px; border-top: 5px solid var(--accent); padding: .7em .8em .8em; min-height: 6.5em; }
+.card.empty { border-top-color: var(--line); background: var(--panel-dim); }
+.l-text .card { min-height: 9em; }
+.portrait .l-text .card { min-height: 0; }
+.portrait .card.empty { min-height: 3.2em; }
+.card .c-num { display: block; font: 600 1.6em/1 var(--display); color: var(--accent); margin-bottom: .2em; }
+.card h3 { font: 600 1.1em/1.35 var(--display); margin: 0 0 .35em; color: var(--accent); }
+.card p { margin: 0; font-size: .78em; line-height: 1.55; }
+.card .c-note { margin-top: .6em; color: var(--muted); font-size: .68em; }
+
+/* problem-solution framework */
+.triad { display: grid; grid-template-columns: 1fr auto 1fr; grid-template-rows: auto auto auto; align-items: center; gap: .5em 1em; margin: .6em 0 1em; }
+.t-node { border: 2px solid var(--signal); border-radius: 12px; padding: .7em .9em; text-align: center; font: 600 1em/1.35 var(--display); background: var(--bg); }
+.t1 { grid-column: 1; grid-row: 1; } .ta { grid-column: 2; grid-row: 1; }
+.t2 { grid-column: 3; grid-row: 1; }
+.tb { grid-column: 1; grid-row: 2; justify-self: end; } .tc { grid-column: 3; grid-row: 2; justify-self: start; }
+.t3 { grid-column: 2; grid-row: 3; min-width: 9em; }
+.t-arrow { color: var(--signal); font-size: 1.6em; line-height: 1; text-align: center; }
+.portrait .triad { grid-template-columns: 1fr; }
+.portrait .t1, .portrait .t2, .portrait .t3 { grid-column: 1; grid-row: auto; }
+.portrait .t-arrow { display: none; }
+
+/* tables */
+table { border-collapse: collapse; width: 100%; font-size: .58em; line-height: 1.4; }
+th, td { text-align: left; padding: .45em .6em; border-bottom: 1px solid var(--line); vertical-align: top; }
+thead th { font-weight: 700; color: var(--accent); border-bottom: 2px solid var(--accent); }
+tbody tr:first-child td { font-style: italic; color: var(--muted); }
+td:first-child { font-weight: 700; }
+tbody tr:last-child td { border-bottom: 0; }
+table.hl-last tbody tr:last-child td { background: var(--signal-soft); color: var(--signal-ink); font-weight: 600; }
+
+/* figures */
+.figs { display: grid; gap: 18px 16px; min-height: 0; grid-template-columns: repeat(var(--c), minmax(0, 1fr)); grid-template-rows: repeat(var(--r), minmax(0, 1fr)); }
+.portrait .figs[data-n="2"], .portrait .figs[data-n="3"] { grid-template-columns: minmax(0,1fr); grid-template-rows: repeat(var(--n, 2), minmax(0,1fr)); }
+.portrait .figs[data-n="3"] { --n: 3; }
+.portrait .figs[data-n="5"], .portrait .figs[data-n="6"], .portrait .figs[data-n="7"], .portrait .figs[data-n="8"] { grid-template-columns: repeat(2, minmax(0,1fr)); grid-template-rows: repeat(4, minmax(0,1fr)); }
+figure { margin: 0; min-height: 0; min-width: 0; display: flex; flex-direction: column; gap: 7px; }
+.zoom { flex: 1; min-height: 0; padding: 0; border: 0; background: transparent; cursor: zoom-in; display: flex; align-items: center; justify-content: center; }
+.zoom img { max-width: 100%; max-height: 100%; width: auto; height: auto; object-fit: contain; display: block; border-radius: 3px; background: var(--img-bg); box-shadow: 0 0 0 1px var(--line); }
+figcaption { flex: none; font-size: 16px; line-height: 1.4; color: var(--muted); display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; text-align: center; }
+.figs[data-n="1"] figcaption { font-size: 18px; }
+.figs[data-n="7"] figcaption, .figs[data-n="8"] figcaption, .figs[data-n="9"] figcaption { -webkit-line-clamp: 1; font-size: 14px; }
+
+/* cover, section, question */
+.k-cover, .k-section { background: var(--hero-bg); color: var(--hero-fg); justify-content: center; }
+.k-cover .bgimg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .32; max-width: none; }
+.cover-in, .sec-in { position: relative; max-width: 1000px; }
+.eyebrow, .part { font: 600 18px/1.3 var(--body); letter-spacing: .1em; color: var(--hero-signal); }
+.k-cover h1 { font: 600 60px/1.3 var(--display); margin: 18px 0 28px; text-wrap: balance; }
+.portrait .k-cover h1 { font-size: 52px; }
+.k-cover .sub { font-size: 25px; line-height: 1.5; opacity: .9; max-width: 34em; margin: 0 0 36px; }
+.byline { display: grid; gap: 6px; font: 400 21px/1.5 var(--body); }
+.byline strong { font-size: 26px; font-weight: 600; }
+.k-section h2 { font: 600 56px/1.3 var(--display); margin: 18px 0 0; text-wrap: balance; }
+.portrait .k-section h2 { font-size: 48px; }
+.sec-in ol.seq, .sec-in ul, .sec-in p { font-size: 26px; margin-top: 30px; color: var(--hero-fg); opacity: .92; }
+.k-section .pgnum, .k-cover .pgnum { color: var(--hero-fg); opacity: .55; }
+.k-question { justify-content: center; align-items: center; background: var(--signal-soft); }
+.q-in { max-width: 960px; }
+.q-label { font: 600 20px/1.3 var(--body); letter-spacing: .08em; color: var(--signal-ink); }
+.q-in ul { list-style: none; padding: 0; margin: 24px 0 0; display: grid; gap: 22px; font: 600 46px/1.4 var(--display); text-wrap: balance; }
+.portrait .q-in ul { font-size: 40px; }
+
+/* control bar */
+.bar { flex: none; height: 56px; display: flex; align-items: center; gap: 10px; padding-bottom: env(safe-area-inset-bottom, 0px); }
+.bar button, .bar a.home { font: 600 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--chip); border: 1px solid var(--line);
+  border-radius: 4px; height: 36px; padding: 0 14px; cursor: pointer; display: inline-flex; align-items: center; gap: .4em; text-decoration: none; flex: none; }
+.bar button:hover, .bar a.home:hover { border-color: var(--accent); }
+.bar a.home { margin-right: 6px; }
+.bar button:disabled { opacity: .4; cursor: default; }
+.bar .count { font: 500 14px/1 var(--mono); color: var(--muted); font-variant-numeric: tabular-nums; min-width: 5.5em; text-align: center; }
+.bar .title { flex: 1; min-width: 0; font-size: 14px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.progress { position: absolute; left: 0; right: 0; top: 0; height: 3px; }
+.progress i { display: block; height: 100%; width: 0; background: var(--signal); transition: width .2s; }
+@media (max-width: 640px) { .bar .title, .bar .opt, .bar .lbl { display: none; } .bar { justify-content: space-between; gap: 6px; } .bar button, .bar a.home { padding: 0 12px; } .bar a.home { margin-right: 0; } }
+:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+
+/* overview */
+.overview { position: fixed; inset: 0; z-index: 20; background: var(--frame); overflow-y: auto;
+  padding: calc(env(safe-area-inset-top, 0px) + 28px) max(16px, env(safe-area-inset-right, 0px)) 40px max(16px, env(safe-area-inset-left, 0px)); }
+.ov-head { max-width: 1100px; margin: 0 auto 18px; display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
+.ov-head h2 { font: 600 26px/1.3 var(--display); margin: 0; }
+.ov-actions { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.ov-head .ov-home, .ov-head button { display: inline-flex; align-items: center; text-decoration: none; font: 600 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--fg); background: var(--chip); border: 1px solid var(--line); border-radius: 4px; height: 36px; padding: 0 14px; cursor: pointer; }
+.ov-list { max-width: 1100px; margin: 0 auto; list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: 8px; }
+.ov-list button { width: 100%; text-align: left; display: flex; gap: 12px; align-items: baseline; padding: 10px 12px; border: 1px solid var(--line); border-radius: 4px;
+  background: var(--bg); color: var(--fg); font: 400 14px/1.4 var(--body); cursor: pointer; }
+.ov-list button:hover, .ov-list button.cur { border-color: var(--accent); }
+.ov-list b { font: 600 12px/1.4 var(--mono); color: var(--accent); min-width: 2.2em; }
+.ov-list .is-part button { background: var(--hero-bg); color: var(--hero-fg); }
+.ov-list .is-part b { color: var(--hero-signal); }
+.ov-note { max-width: 1100px; margin: 22px auto 0; color: var(--muted); font-size: 13px; line-height: 1.6; }
+
+dialog.lb { border: 0; padding: 0; background: transparent; max-width: 96vw; max-height: 94vh; overflow: visible; }
+dialog.lb::backdrop { background: rgba(8, 10, 12, .88); }
+dialog.lb img { display: block; max-width: 96vw; max-height: 82vh; margin: 0 auto; background: #fff; border-radius: 3px; }
+dialog.lb p { color: #eef0f3; font-size: 15px; line-height: 1.5; text-align: center; margin: .8rem auto 0; max-width: 70ch; }
+dialog.lb .x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px); right: calc(env(safe-area-inset-right, 0px) + 12px);
+  font: 600 13px/1 var(--mono); text-transform: uppercase; letter-spacing: .06em; color: #fff; background: rgba(255,255,255,.16); border: 0; border-radius: 4px; padding: .7rem .9rem; cursor: pointer; }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="viewport" id="viewport">
+    <div class="stage" id="stage">
+<section class="slide k-cover" id="s1" data-n="1" aria-roledescription="slide" aria-label="1 / 64" hidden><img class="bgimg" src="img/s01_5.webp" alt=""><div class="cover-in"><div class="eyebrow">高師大性別所演講</div><h1>女性做為「解方」？<br>全球發展、營養政治與菲律賓的農食創新</h1><div class="byline"><strong>江順楠</strong><span>國立政治大學創新國際學院</span></div></div><div class="pgnum">1</div></section>
+<section class="slide k-content" id="s2" data-n="2" aria-roledescription="slide" aria-label="2 / 64" hidden><header class="s-head"><h2>研究背景</h2></header><div class="s-body l-text"><div class="txt"><ul><li>社會科學背景<ul><li>和不同領域學者合作（地理學、生態學、農業科學、營養科學、教育學）</li></ul></li><li>研究領域<ul><li>科技研究（STS）</li><li>農食研究</li><li>全球發展研究</li></ul></li><li>Research issue<ul><li>全球發展中的「解方治理」</li><li>能源轉型下的全球食農體系</li><li>高等教育國際化的在地實作</li><li>GenAI如何影響認知勞動分工的重組</li></ul></li></ul></div></div><div class="pgnum">2</div></section>
+<section class="slide k-content" id="s3" data-n="3" aria-roledescription="slide" aria-label="3 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s03_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s03_3.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">3</div></section>
+<section class="slide k-content" id="s4" data-n="4" aria-roledescription="slide" aria-label="4 / 64" hidden><header class="s-head"><h2>Five agrifood approaches to addressing malnutrition（五種針對營養不良的農業取徑/案例）</h2></header><div class="s-body l-figs"><div class="figs" style="--c:3;--r:2" data-n="5"><figure><button class="zoom" type="button" data-src="img/s04_40.webp" data-cap="Rice biofortification（生物強化稻米）" aria-label="放大圖片"><img src="img/s04_40.webp" width="393" height="425" alt="Rice biofortification（生物強化稻米）" loading="lazy"></button><figcaption>Rice biofortification（生物強化稻米）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s04_38.webp" data-cap="School Gardening（校園菜園）" aria-label="放大圖片"><img src="img/s04_38.webp" width="1600" height="847" alt="School Gardening（校園菜園）" loading="lazy"></button><figcaption>School Gardening（校園菜園）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s04_14.webp" data-cap="Brown Rice Consumption（糙米飲食推廣）" aria-label="放大圖片"><img src="img/s04_14.webp" width="1478" height="1600" alt="Brown Rice Consumption（糙米飲食推廣）" loading="lazy"></button><figcaption>Brown Rice Consumption（糙米飲食推廣）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s04_42.webp" data-cap="Moringa supplementation（食品添加辣木鈣）" aria-label="放大圖片"><img src="img/s04_42.webp" width="1600" height="848" alt="Moringa supplementation（食品添加辣木鈣）" loading="lazy"></button><figcaption>Moringa supplementation（食品添加辣木鈣）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s04_35.webp" data-cap="Rice Fortification（強化稻米）" aria-label="放大圖片"><img src="img/s04_35.webp" width="1600" height="849" alt="Rice Fortification（強化稻米）" loading="lazy"></button><figcaption>Rice Fortification（強化稻米）</figcaption></figure></div></div><div class="pgnum">4</div></section>
+<section class="slide k-content" id="s5" data-n="5" aria-roledescription="slide" aria-label="5 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page5.webp" data-cap="" aria-label="放大圖片"><img src="img/page5.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">5</div></section>
+<section class="slide k-content" id="s6" data-n="6" aria-roledescription="slide" aria-label="6 / 64" hidden><header class="s-head"><h2>The rise of nutrition-sensitive agriculture</h2></header><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s06_3.webp" data-cap="Source: FAO e-learning online course" aria-label="放大圖片"><img src="img/s06_3.webp" width="1366" height="768" alt="Source: FAO e-learning online course" loading="lazy"></button><figcaption>Source: FAO e-learning online course</figcaption></figure></div></div><div class="pgnum">6</div></section>
+<section class="slide k-content" id="s7" data-n="7" aria-roledescription="slide" aria-label="7 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s07_3.webp" data-cap="2000: Millennium Development Goals (MDG)&lt;br&gt;Poverty + Hunger" aria-label="放大圖片"><img src="img/s07_3.webp" width="200" height="200" alt="2000: Millennium Development Goals (MDG)Poverty + Hunger" loading="lazy"></button><figcaption>2000: Millennium Development Goals (MDG)<br>Poverty + Hunger</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s07_5.webp" data-cap="2015: Sustainable Development Goals (SDG)&lt;br&gt;Malnutrition + Sustainable Agriculture" aria-label="放大圖片"><img src="img/s07_5.webp" width="773" height="596" alt="2015: Sustainable Development Goals (SDG)Malnutrition + Sustainable Agriculture" loading="lazy"></button><figcaption>2015: Sustainable Development Goals (SDG)<br>Malnutrition + Sustainable Agriculture</figcaption></figure></div></div><div class="pgnum">7</div></section>
+<section class="slide k-content" id="s8" data-n="8" aria-roledescription="slide" aria-label="8 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s08_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s08_3.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">8</div></section>
+<section class="slide k-content" id="s9" data-n="9" aria-roledescription="slide" aria-label="9 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s09_2.webp" data-cap="" aria-label="放大圖片"><img src="img/s09_2.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">9</div></section>
+<section class="slide k-question" id="s10" data-n="10" aria-roledescription="slide" aria-label="10 / 64" hidden><div class="q-in"><div class="q-label">這次分享的核心問題</div><ul><li>女性在這個營養治理世界裡的角色？</li></ul></div><div class="pgnum">10</div></section>
+<section class="slide k-content" id="s11" data-n="11" aria-roledescription="slide" aria-label="11 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s11_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s11_3.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">11</div></section>
+<section class="slide k-content" id="s12" data-n="12" aria-roledescription="slide" aria-label="12 / 64" hidden><header class="s-head"><h2>在菲律賓的田野</h2></header><div class="s-body l-split-wide"><div class="txt"><ul><li>兩年資料蒐集 (2017.09 – 2019.08)</li><li>身份：SEARCA 訪問學者</li><li>追蹤五個農業創新計畫的發展：<ul><li>參與觀察（會議、工廠、公開活動等）</li><li>訪談（科學家、NGO、政府官員、企業家…）</li><li>文獻蒐集（農業發展和營養不良政策的歷史）</li></ul></li><li>生活在菲律賓的「發展場域」中<ul><li>協助SEARCA籌備國際會議</li><li>參與SEARCA內部計畫</li><li>受邀演講</li><li>參與專家諮詢會議</li><li>拜訪政府官員</li><li>拜訪NGO</li></ul></li></ul></div><div class="figs" style="--c:1;--r:3" data-n="3"><figure><button class="zoom" type="button" data-src="img/s12_7.webp" data-cap="" aria-label="放大圖片"><img src="img/s12_7.webp" width="1071" height="940" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s12_11.webp" data-cap="" aria-label="放大圖片"><img src="img/s12_11.webp" width="1068" height="949" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s12_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s12_5.webp" width="1290" height="906" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">12</div></section>
+<section class="slide k-content" id="s13" data-n="13" aria-roledescription="slide" aria-label="13 / 64" hidden><header class="s-head"><h2>Five agrifood approaches to addressing malnutrition（五種針對營養不良的農業取徑/案例）</h2></header><div class="s-body l-figs"><div class="figs" style="--c:3;--r:2" data-n="5"><figure><button class="zoom" type="button" data-src="img/s13_40.webp" data-cap="Rice biofortification（生物強化稻米）" aria-label="放大圖片"><img src="img/s13_40.webp" width="393" height="425" alt="Rice biofortification（生物強化稻米）" loading="lazy"></button><figcaption>Rice biofortification（生物強化稻米）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s13_38.webp" data-cap="School Gardening（校園菜園）" aria-label="放大圖片"><img src="img/s13_38.webp" width="1600" height="847" alt="School Gardening（校園菜園）" loading="lazy"></button><figcaption>School Gardening（校園菜園）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s13_14.webp" data-cap="Brown Rice Consumption（糙米飲食推廣）" aria-label="放大圖片"><img src="img/s13_14.webp" width="1478" height="1600" alt="Brown Rice Consumption（糙米飲食推廣）" loading="lazy"></button><figcaption>Brown Rice Consumption（糙米飲食推廣）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s13_42.webp" data-cap="Moringa supplementation（食品添加辣木鈣）" aria-label="放大圖片"><img src="img/s13_42.webp" width="1600" height="848" alt="Moringa supplementation（食品添加辣木鈣）" loading="lazy"></button><figcaption>Moringa supplementation（食品添加辣木鈣）</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s13_35.webp" data-cap="Rice Fortification（強化稻米）" aria-label="放大圖片"><img src="img/s13_35.webp" width="1600" height="849" alt="Rice Fortification（強化稻米）" loading="lazy"></button><figcaption>Rice Fortification（強化稻米）</figcaption></figure></div></div><div class="pgnum">13</div></section>
+<section class="slide k-content" id="s14" data-n="14" aria-roledescription="slide" aria-label="14 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s14_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s14_3.webp" width="1080" height="690" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">14</div></section>
+<section class="slide k-content" id="s15" data-n="15" aria-roledescription="slide" aria-label="15 / 64" hidden><div class="s-body l-text"><div class="txt"><table><thead><tr><th>Problem ／ Approach</th><th>1930s ~ 1950s</th><th>1960s ~ 1980s</th><th>1990s ~ 2000s</th><th>2000s ~ 2010s</th></tr></thead><tbody><tr><td>Problem</td><td>Beriberi (Vitamin B1 deficiency)</td><td>Rice self-sufficiency &amp; Protein and energy deficiency</td><td>Micronutrient deficiency</td><td>Persistence of multiple forms of malnutrition</td></tr><tr><td>Rice biofortification</td><td>N/A</td><td>- Rice breeding for high protein content</td><td>- Golden Rice Project<br>- Rice breeding for high iron content</td><td>- Golden Rice Project</td></tr><tr><td>Rice fortification</td><td>- Rice Enrichment Project</td><td>N/A</td><td>- Fortified Vitamin (FV) Rice Project</td><td>- Iron-Premix Rice Project</td></tr><tr><td>School gardening</td><td>N/A</td><td>- the Green Revolution Campaign (Household and School Gardening)</td><td>N/A</td><td>- SEARCA School-plus-Home Gardening Project</td></tr><tr><td>Brown Rice consumption</td><td>- Mandate to return to consuming brown rice</td><td>- Mandate to milling 10% of brown rice in each mill</td><td>- Asia Rice Foundation's brown rice campaign</td><td>- PhilRice's BeRICEponsible Campaign</td></tr><tr><td>Moringa Supplementation</td><td>- Rice bran supplementation<br>- Milk supplementation</td><td>- Backyard Moringa production and consumption<br>- Nutribun</td><td>- Moringa supplementation in various food<br>- Moringa consumption</td><td>- Moringa Industry Development Initiative</td></tr></tbody></table><div class="callout">← Retrace the history of each agrifood approach</div></div></div><div class="pgnum">15</div></section>
+<section class="slide k-content" id="s16" data-n="16" aria-roledescription="slide" aria-label="16 / 64" hidden><header class="s-head"><h2>The Problem-Solution Analytical Framework<br>for analyzing coexisting solutions</h2></header><div class="s-body l-text"><div class="txt"><div class="triad"><div class="t-node t1">Historical Legacy of the coexistence of solutions</div><div class="t-arrow ta" aria-hidden="true">⟷</div><div class="t-node t2">Diverse ways of project localization</div><div class="t-arrow tb" aria-hidden="true">⤡</div><div class="t-arrow tc" aria-hidden="true">⤢</div><div class="t-node t3">Shared infrastructure</div></div><p class="small">➔ Inspired by Michel Foucault &amp; Draw from STS scholars' theorizing of problematization (Foucault 1984; Callon 2009; Laurent 2017)</p></div></div><div class="pgnum">16</div></section>
+<section class="slide k-content" id="s17" data-n="17" aria-roledescription="slide" aria-label="17 / 64" hidden><header class="s-head"><h2>The Problem-Solution Analytical Framework<br>for analyzing coexisting solutions</h2></header><div class="s-body l-text"><div class="txt"><div class="triad"><div class="t-node t1">Historical Legacy of the coexistence of solutions</div><div class="t-arrow ta" aria-hidden="true">⟷</div><div class="t-node t2">Diverse ways of project localization</div><div class="t-arrow tb" aria-hidden="true">⤡</div><div class="t-arrow tc" aria-hidden="true">⤢</div><div class="t-node t3">Shared infrastructure</div></div><div class="stamp">沒有性別視角的分析</div><p class="small">➔ Inspired by Michel Foucault &amp; Draw from STS scholars' theorizing of problematization (Foucault 1984; Callon 2009; Laurent 2017)</p></div></div><div class="pgnum">17</div></section>
+<section class="slide k-content" id="s18" data-n="18" aria-roledescription="slide" aria-label="18 / 64" hidden><header class="s-head"><h2>專書寫作</h2></header><div class="s-body l-text"><div class="txt"><p><i>Craving Solutions: Coexistence, Neglect, and the Making of Malnutrition in the Philippines</i></p><ul><li>博士論文改寫中</li><li>針對營養不良問題的農食解方<ul><li>歷史發展和交纏</li><li>農業發展史和營養科學史</li><li>不被視為解方的可能解方</li></ul></li><li>今天這個分享的基礎</li></ul></div></div><div class="pgnum">18</div></section>
+<section class="slide k-content" id="s19" data-n="19" aria-roledescription="slide" aria-label="19 / 64" hidden><header class="s-head"><h2>專書寫作</h2></header><div class="s-body l-text"><div class="txt"><p><i>Craving Solutions: Coexistence, Neglect, and the Making of Malnutrition in the Philippines</i></p><ul><li>博士論文改寫中</li><li>針對營養不良問題的農食解方<ul><li>歷史發展和交纏</li><li>農業發展史和營養科學史</li><li>不被視為解方的可能解方</li></ul></li><li>今天這個分享的基礎</li></ul><div class="stamp">女性做為解方？</div></div></div><div class="pgnum">19</div></section>
+<section class="slide k-content" id="s20" data-n="20" aria-roledescription="slide" aria-label="20 / 64" hidden><header class="s-head"><h2>女性做為解方？</h2></header><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s20_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s20_5.webp" width="595" height="550" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s20_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s20_3.webp" width="552" height="625" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">20</div></section>
+<section class="slide k-content" id="s21" data-n="21" aria-roledescription="slide" aria-label="21 / 64" hidden><header class="s-head"><div class="s-label">全球發展的文獻</div><h2>女性做為「解方」的四種形式</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:4"><div class="card"><span class="c-num">1</span><h3>賦權女性作為解方</h3><p>女性對家人和環境的在意、無私的特質，以及負責任的可能性</p><p class="c-note">例如：CCT、microfinance、invest in girls（Chant）</p></div><div class="card"><span class="c-num">2</span><h3>女性作為隱藏勞動</h3><p>女性在特定性別權力關係的框架下，扮演了關鍵但是不被重視的角色</p><p class="c-note">例如：加工出口區女工、call center、international division of reproductive labor</p></div><div class="card"><span class="c-num">3</span><h3>女性作為領導者</h3><p>女性的視野、生命經驗，以及溝通協調能力</p><p class="c-note">例如：不論是 grassroots 或其他層級的 leaders（women in development）</p></div><div class="card"><span class="c-num">4</span><h3>女性身體作為解方</h3><p>女性的身體作為小孩的孕育者，是真正生物性的面向</p><p class="c-note">例如：1000 days 裡 maternal 與 infant malnutrition 的連結</p></div></div></div></div><div class="pgnum">21</div></section>
+<section class="slide k-content" id="s22" data-n="22" aria-roledescription="slide" aria-label="22 / 64" hidden><header class="s-head"><div class="s-label">四種形式的共同點</div><h2>所謂的女性作為解方，<br>常常都是仰賴既有的性別關係。</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:3"><div class="card"><h3>身體</h3><p>女性的身體作為小孩的孕育者</p></div><div class="card"><h3>角色</h3><p>女性作為媽媽，或家戶裡面的照顧者</p></div><div class="card"><h3>價值</h3><p>在更大的結構下，某一種性別價值的承載者</p></div></div><p>因而造成很多問題。</p><p class="small">參考：Chant（2016），Women, girls, and world poverty: empowerment, equality or essentialism?</p></div></div><div class="pgnum">22</div></section>
+<section class="slide k-content" id="s23" data-n="23" aria-roledescription="slide" aria-label="23 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:3;--r:1" data-n="3"><figure><button class="zoom" type="button" data-src="img/s23_2.webp" data-cap="Aya Hirata Kimura" aria-label="放大圖片"><img src="img/s23_2.webp" width="596" height="900" alt="Aya Hirata Kimura" loading="lazy"></button><figcaption>Aya Hirata Kimura</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s23_4.webp" data-cap="Emily Yates-Doerr" aria-label="放大圖片"><img src="img/s23_4.webp" width="1067" height="1600" alt="Emily Yates-Doerr" loading="lazy"></button><figcaption>Emily Yates-Doerr</figcaption></figure><figure><button class="zoom" type="button" data-src="img/s23_6.webp" data-cap="Michelle Pentecost" aria-label="放大圖片"><img src="img/s23_6.webp" width="459" height="693" alt="Michelle Pentecost" loading="lazy"></button><figcaption>Michelle Pentecost</figcaption></figure></div></div><div class="pgnum">23</div></section>
+<section class="slide k-content" id="s24" data-n="24" aria-roledescription="slide" aria-label="24 / 64" hidden><header class="s-head"><div class="s-label">這次分享的主軸</div><h2>在我的研究中的這些解方，和女性的關聯是什麼？</h2></header><div class="s-body l-text"><div class="txt"><div class="panels"><div class="panel">有哪些解方有可能不需要仰賴既有性別關係？</div><div class="panel">甚至是有試圖改變既有性別權力結構嗎？</div></div></div></div><div class="pgnum">24</div></section>
+<section class="slide k-content" id="s25" data-n="25" aria-roledescription="slide" aria-label="25 / 64" hidden><div class="s-body l-text"><div class="txt"><table class="hl-last"><thead><tr><th>Problem ／ Solution</th><th>1930s ~ 1950s</th><th>1960s ~ 1980s</th><th>1980s ~ 2000s</th><th>2000s ~ 2010s</th></tr></thead><tbody><tr><td>Problem</td><td>Beriberi (Vitamin B1 deficiency)</td><td>Food self-sufficiency &amp; Protein deficiency</td><td>Micronutrient deficiency</td><td>Persistence of multiple forms of malnutrition &amp; agricultural development agendas</td></tr><tr><td>Biofortification</td><td>N/A</td><td>- Rice breeding for high protein content</td><td>- Golden Rice Project<br>- Rice breeding for high iron content</td><td>- Golden Rice Project<br>- Healthy Rice Project</td></tr><tr><td>Fortification</td><td>- Rice Enrichment Project</td><td>N/A</td><td>- Fortified Vitamin (FV) Rice Project</td><td>- Iron-Premix Rice Project</td></tr><tr><td>Diet diversification with school gardening</td><td>N/A</td><td>- the Green Revolution Campaign (Household and School Gardening)</td><td>N/A</td><td>- School Gardening program</td></tr><tr><td>Wholegrain consumption</td><td>- Mandate to return to consuming brown rice</td><td>- Mandate to milling 10% of brown rice in each mill</td><td>- Asia Rice Foundation's brown rice campaign</td><td>- FNRI's brown rice campaign<br>- OXFAM's brown rice campaign<br>- PhilRice's BeRICEponsible Campaign</td></tr><tr><td>Supplementation of nutrients via entire food</td><td>- Rice bran supplementation<br>- Milk supplementation</td><td>- Backyard Moringa production and consumption<br>- Nutribun</td><td>- Moringa supplementation in various food<br>- Moringa consumption</td><td>- Moringa Industry Development Initiative</td></tr><tr><td>Problem-solution constellation</td><td>Knowing the Problem through Exploring its Solutions</td><td>(De-)Politicized Problems and Solutions</td><td>The Singular Problem with Coordinated Solutions</td><td>The Persistence of Problems and Solutions</td></tr></tbody></table></div></div><div class="pgnum">25</div></section>
+<section class="slide k-content" id="s26" data-n="26" aria-roledescription="slide" aria-label="26 / 64" hidden><header class="s-head"><div class="s-label">三個初步觀察</div><h2>從歷史上來看</h2></header><div class="s-body l-text"><div class="txt"><ol class="seq"><li>在菲律賓，女性做為帶領解方發展的角色，蠻常見的，這和菲律賓職場上的性別分工可能有關。</li><li>大多數的解方，還是仰賴既有性別角色。</li><li>那些沒有仰賴既有性別角色的解方，通常就是一些期待可以直接繞過社會關係的技術創新；或者不在意在地社會脈絡的政策措施</li></ol></div></div><div class="pgnum">26</div></section>
+<section class="slide k-section" id="s27" data-n="27" aria-roledescription="slide" aria-label="27 / 64" hidden><div class="sec-in"><div class="part">讓我們從一個歷史案例說起</div><h2>1880年代~1960年代的腳氣病</h2></div><div class="pgnum">27</div></section>
+<section class="slide k-content" id="s28" data-n="28" aria-roledescription="slide" aria-label="28 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s28_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s28_3.webp" width="690" height="445" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s28_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s28_5.webp" width="740" height="795" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">28</div></section>
+<section class="slide k-content" id="s29" data-n="29" aria-roledescription="slide" aria-label="29 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page29.webp" data-cap="" aria-label="放大圖片"><img src="img/page29.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">29</div></section>
+<section class="slide k-content" id="s30" data-n="30" aria-roledescription="slide" aria-label="30 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/page30L.webp" data-cap="" aria-label="放大圖片"><img src="img/page30L.webp" width="1507" height="1500" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s30_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s30_3.webp" width="1200" height="1600" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">30</div></section>
+<section class="slide k-content" id="s31" data-n="31" aria-roledescription="slide" aria-label="31 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page31.webp" data-cap="" aria-label="放大圖片"><img src="img/page31.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">31</div></section>
+<section class="slide k-content" id="s32" data-n="32" aria-roledescription="slide" aria-label="32 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page32.webp" data-cap="" aria-label="放大圖片"><img src="img/page32.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">32</div></section>
+<section class="slide k-content" id="s33" data-n="33" aria-roledescription="slide" aria-label="33 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page33.webp" data-cap="" aria-label="放大圖片"><img src="img/page33.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">33</div></section>
+<section class="slide k-content" id="s34" data-n="34" aria-roledescription="slide" aria-label="34 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page34.webp" data-cap="" aria-label="放大圖片"><img src="img/page34.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">34</div></section>
+<section class="slide k-content" id="s35" data-n="35" aria-roledescription="slide" aria-label="35 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page35.webp" data-cap="" aria-label="放大圖片"><img src="img/page35.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">35</div></section>
+<section class="slide k-content" id="s36" data-n="36" aria-roledescription="slide" aria-label="36 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:2" data-n="3"><figure><button class="zoom" type="button" data-src="img/s36_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s36_5.webp" width="702" height="668" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s36_7.webp" data-cap="" aria-label="放大圖片"><img src="img/s36_7.webp" width="1024" height="727" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s36_3.webp" data-cap="" aria-label="放大圖片"><img src="img/s36_3.webp" width="1377" height="623" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">36</div></section>
+<section class="slide k-content" id="s37" data-n="37" aria-roledescription="slide" aria-label="37 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s37_1028.webp" data-cap="" aria-label="放大圖片"><img src="img/s37_1028.webp" width="465" height="722" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s37_1026.webp" data-cap="" aria-label="放大圖片"><img src="img/s37_1026.webp" width="640" height="427" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">37</div></section>
+<section class="slide k-content" id="s38" data-n="38" aria-roledescription="slide" aria-label="38 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page38.webp" data-cap="" aria-label="放大圖片"><img src="img/page38.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">38</div></section>
+<section class="slide k-content" id="s39" data-n="39" aria-roledescription="slide" aria-label="39 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page39.webp" data-cap="" aria-label="放大圖片"><img src="img/page39.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">39</div></section>
+<section class="slide k-content" id="s40" data-n="40" aria-roledescription="slide" aria-label="40 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s40_4.webp" data-cap="" aria-label="放大圖片"><img src="img/s40_4.webp" width="1024" height="1536" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s40_2.webp" data-cap="" aria-label="放大圖片"><img src="img/s40_2.webp" width="866" height="741" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">40</div></section>
+<section class="slide k-content" id="s41" data-n="41" aria-roledescription="slide" aria-label="41 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s41_9.webp" data-cap="" aria-label="放大圖片"><img src="img/s41_9.webp" width="1119" height="1600" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s41_7.webp" data-cap="" aria-label="放大圖片"><img src="img/s41_7.webp" width="1600" height="1262" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">41</div></section>
+<section class="slide k-content" id="s42" data-n="42" aria-roledescription="slide" aria-label="42 / 64" hidden><header class="s-head"><h2>菲律賓的營養治理</h2></header><div class="s-body l-figs"><div class="figs" style="--c:3;--r:1" data-n="3"><figure><button class="zoom" type="button" data-src="img/s42_9.webp" data-cap="" aria-label="放大圖片"><img src="img/s42_9.webp" width="270" height="187" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s42_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s42_5.webp" width="1600" height="900" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/page42R.webp" data-cap="" aria-label="放大圖片"><img src="img/page42R.webp" width="1534" height="1500" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">42</div></section>
+<section class="slide k-content" id="s43" data-n="43" aria-roledescription="slide" aria-label="43 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page43.webp" data-cap="" aria-label="放大圖片"><img src="img/page43.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">43</div></section>
+<section class="slide k-content" id="s44" data-n="44" aria-roledescription="slide" aria-label="44 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page44.webp" data-cap="" aria-label="放大圖片"><img src="img/page44.webp" width="1600" height="900" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">44</div></section>
+<section class="slide k-content" id="s45" data-n="45" aria-roledescription="slide" aria-label="45 / 64" hidden><header class="s-head"><div class="s-label">和女性的連結</div><h2>三種不同的歷史發展</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:3"><div class="card empty" aria-hidden="true"></div><div class="card empty" aria-hidden="true"></div><div class="card empty" aria-hidden="true"></div></div></div></div><div class="pgnum">45</div></section>
+<section class="slide k-content" id="s46" data-n="46" aria-roledescription="slide" aria-label="46 / 64" hidden><header class="s-head"><div class="s-label">和女性的連結</div><h2>三種不同的歷史發展</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:3"><div class="card"><h3>繞過既有社會關係結構</h3><p>直接取代原先的飲食，不要擾動既有社會關係。</p></div><div class="card empty" aria-hidden="true"></div><div class="card empty" aria-hidden="true"></div></div></div></div><div class="pgnum">46</div></section>
+<section class="slide k-content" id="s47" data-n="47" aria-roledescription="slide" aria-label="47 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:3;--r:1" data-n="3"><figure><button class="zoom" type="button" data-src="img/s47_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s47_5.webp" width="795" height="712" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s47_6.webp" data-cap="" aria-label="放大圖片"><img src="img/s47_6.webp" width="1600" height="1200" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s47_7.webp" data-cap="" aria-label="放大圖片"><img src="img/s47_7.webp" width="1600" height="1222" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">47</div></section>
+<section class="slide k-content" id="s48" data-n="48" aria-roledescription="slide" aria-label="48 / 64" hidden><header class="s-head"><div class="s-label">和女性的連結</div><h2>三種不同的發展</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:3"><div class="card empty" aria-hidden="true"></div><div class="card"><h3>高度仰賴既有性別結構</h3><p>媽媽和老師成為主要的節點，多層次的動員和介入。</p></div><div class="card empty" aria-hidden="true"></div></div></div></div><div class="pgnum">48</div></section>
+<section class="slide k-content" id="s49" data-n="49" aria-roledescription="slide" aria-label="49 / 64" hidden><header class="s-head"><h2>school gardening</h2></header><div class="s-body l-split-narrow"><div class="txt"><ul><li>policy solution to various issues ➔ multifunctionality</li><li>food self-sufficiency</li><li>organic farming</li></ul></div><div class="figs" style="--c:2;--r:2" data-n="4"><figure><button class="zoom" type="button" data-src="img/s49_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s49_5.webp" width="1600" height="1436" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s49_7.webp" data-cap="" aria-label="放大圖片"><img src="img/s49_7.webp" width="1600" height="802" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s49_9.webp" data-cap="" aria-label="放大圖片"><img src="img/s49_9.webp" width="1600" height="802" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s49_11.webp" data-cap="" aria-label="放大圖片"><img src="img/s49_11.webp" width="1600" height="802" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">49</div></section>
+<section class="slide k-content" id="s50" data-n="50" aria-roledescription="slide" aria-label="50 / 64" hidden><header class="s-head"><div class="s-label">和女性的連結</div><h2>三種不同的發展</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:3"><div class="card empty" aria-hidden="true"></div><div class="card empty" aria-hidden="true"></div><div class="card"><h3>女性健康變成主要問題</h3><p>發展出以中年女性的健康問題為核心的解方。</p></div></div></div></div><div class="pgnum">50</div></section>
+<section class="slide k-content" id="s51" data-n="51" aria-roledescription="slide" aria-label="51 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:2;--r:1" data-n="2"><figure><button class="zoom" type="button" data-src="img/s51_9.webp" data-cap="" aria-label="放大圖片"><img src="img/s51_9.webp" width="1321" height="1600" alt="" loading="lazy"></button></figure><figure><button class="zoom" type="button" data-src="img/s51_18.webp" data-cap="" aria-label="放大圖片"><img src="img/s51_18.webp" width="1143" height="1600" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">51</div></section>
+<section class="slide k-content" id="s52" data-n="52" aria-roledescription="slide" aria-label="52 / 64" hidden><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s52_2.webp" data-cap="" aria-label="放大圖片"><img src="img/s52_2.webp" width="1600" height="1200" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">52</div></section>
+<section class="slide k-content" id="s53" data-n="53" aria-roledescription="slide" aria-label="53 / 64" hidden><header class="s-head"><div class="s-label">和女性的連結</div><h2>三種不同的發展</h2></header><div class="s-body l-text"><div class="txt"><div class="cards" style="--n:3"><div class="card"><h3>繞過既有社會關係結構</h3><p>直接取代原先的飲食，不要擾動既有社會關係。</p></div><div class="card"><h3>高度仰賴既有性別結構</h3><p>媽媽和老師成為主要的節點，多層次的動員和介入。</p></div><div class="card"><h3>女性健康變成主要問題</h3><p>發展出以中年女性的健康問題為核心的解方。</p></div></div></div></div><div class="pgnum">53</div></section>
+<section class="slide k-question" id="s54" data-n="54" aria-roledescription="slide" aria-label="54 / 64" hidden><div class="q-in"><div class="q-label">更關鍵的問題</div><ul><li>為什麼以「改變既有性別權力結構」為目標的解方不容易存在？</li></ul></div><div class="pgnum">54</div></section>
+<section class="slide k-content" id="s55" data-n="55" aria-roledescription="slide" aria-label="55 / 64" hidden><header class="s-head"><h2>The Problem-Solution Analytical Framework<br>for analyzing coexisting solutions</h2></header><div class="s-body l-text"><div class="txt"><div class="triad"><div class="t-node t1">Historical Legacy of the coexistence of solutions</div><div class="t-arrow ta" aria-hidden="true">⟷</div><div class="t-node t2">Diverse ways of project localization</div><div class="t-arrow tb" aria-hidden="true">⤡</div><div class="t-arrow tc" aria-hidden="true">⤢</div><div class="t-node t3">Shared infrastructure</div></div><p class="small">➔ Inspired by Michel Foucault &amp; Draw from STS scholars' theorizing of problematization (Foucault 1984; Callon 2009; Laurent 2017)</p></div></div><div class="pgnum">55</div></section>
+<section class="slide k-content" id="s56" data-n="56" aria-roledescription="slide" aria-label="56 / 64" hidden><header class="s-head"><h2>共享的基礎設施</h2></header><div class="s-body l-text"><div class="txt"><ul><li>界定問題的基礎設施</li><li>支持解方發展的基礎設施</li><li>動員行動者貢獻解方的基礎設施</li></ul><div class="callout">➔ 每個解方和這些基礎建設的互動都不相同。</div></div></div><div class="pgnum">56</div></section>
+<section class="slide k-content" id="s57" data-n="57" aria-roledescription="slide" aria-label="57 / 64" hidden><header class="s-head"><h2>界定問題的基礎設施</h2></header><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page57R.webp" data-cap="" aria-label="放大圖片"><img src="img/page57R.webp" width="1534" height="1500" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">57</div></section>
+<section class="slide k-content" id="s58" data-n="58" aria-roledescription="slide" aria-label="58 / 64" hidden><header class="s-head"><h2>界定問題的基礎設施</h2></header><div class="s-body l-split-narrow"><div class="txt"><div class="stamp">全國營養調查裡，沒有性別分工的問題，也沒有調查「誰」主要負責小孩的飲食或健康。</div></div><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page57R.webp" data-cap="" aria-label="放大圖片"><img src="img/page57R.webp" width="1534" height="1500" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">58</div></section>
+<section class="slide k-content" id="s59" data-n="59" aria-roledescription="slide" aria-label="59 / 64" hidden><header class="s-head"><h2>支持解方發展的基礎設施</h2></header><div class="s-body l-text"><div class="txt"><div class="compare"><div class="cmp-k">Public Sector</div><div class="cmp-v">the central government and different layers of local government units, public research institutes (funding, research, intervention)</div><div class="cmp-k">Academia</div><div class="cmp-v">public and private universities (research &amp; intervention)</div><div class="cmp-k">Nonprofit Sector</div><div class="cmp-v">local organizations, international development agencies, nonprofit research institutes (funding, research, intervention)</div></div><div class="chips"><span class="chip">Moringa Industry development Initiative</span><span class="chip">Iron-Fortified Rice Project</span><span class="chip">School Gardening Project</span><span class="chip">Brown rice campaign</span><span class="chip">Golden Rice Project</span></div></div></div><div class="pgnum">59</div></section>
+<section class="slide k-content" id="s60" data-n="60" aria-roledescription="slide" aria-label="60 / 64" hidden><header class="s-head"><h2>支持解方發展的基礎設施</h2></header><div class="s-body l-text"><div class="txt"><div class="compare"><div class="cmp-k">Public Sector</div><div class="cmp-v">the central government and different layers of local government units, public research institutes (funding, research, intervention)</div><div class="cmp-k">Academia</div><div class="cmp-v">public and private universities (research &amp; intervention)</div><div class="cmp-k">Nonprofit Sector</div><div class="cmp-v">local organizations, international development agencies, nonprofit research institutes (funding, research, intervention)</div></div><div class="chips"><span class="chip">Moringa Industry development Initiative</span><span class="chip">Iron-Fortified Rice Project</span><span class="chip">School Gardening Project</span><span class="chip">Brown rice campaign</span><span class="chip">Golden Rice Project</span></div><div class="stamp">社會科學領域研究者，只有經濟學和發展推廣(DevCom)有比較實質的參與。</div></div></div><div class="pgnum">60</div></section>
+<section class="slide k-content" id="s61" data-n="61" aria-roledescription="slide" aria-label="61 / 64" hidden><header class="s-head"><h2>動員行動者貢獻解方的基礎設施</h2></header><div class="s-body l-figs"><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page61R.webp" data-cap="" aria-label="放大圖片"><img src="img/page61R.webp" width="1600" height="1428" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">61</div></section>
+<section class="slide k-content" id="s62" data-n="62" aria-roledescription="slide" aria-label="62 / 64" hidden><header class="s-head"><h2>動員行動者貢獻解方的基礎設施</h2></header><div class="s-body l-split-narrow"><div class="txt"><div class="stamp">各種「情感」(affect)作為動員基礎；社會改革團體不是各種聚會的參與者。</div></div><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/page61R.webp" data-cap="" aria-label="放大圖片"><img src="img/page61R.webp" width="1600" height="1428" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">62</div></section>
+<section class="slide k-content" id="s63" data-n="63" aria-roledescription="slide" aria-label="63 / 64" hidden><header class="s-head"><h2>結語</h2></header><div class="s-body l-split-wide"><div class="txt"><ul><li>營養治理是一個高度性別化的場域。</li><li>從歷史的歷程來看，女性的角色有逐漸在轉變，但是也有很多重複出現的樣態。</li><li>改變性別關係的解方，始終沒有出現在以農食創新為主的解方地景裡。</li><li>會在專書寫作的過程中進一步探索相關議題。歡迎回饋！</li></ul></div><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s63_6.webp" data-cap="" aria-label="放大圖片"><img src="img/s63_6.webp" width="1016" height="1438" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">63</div></section>
+<section class="slide k-content" id="s64" data-n="64" aria-roledescription="slide" aria-label="64 / 64" hidden><header class="s-head"><h2>感謝聆聽～</h2></header><div class="s-body l-split"><div class="txt"><p>如有任何回饋，歡迎分享給我！</p><p>聯繫方式：江順楠（chiangsn@nccu.edu.tw）</p></div><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/s64_5.webp" data-cap="" aria-label="放大圖片"><img src="img/s64_5.webp" width="1600" height="1595" alt="" loading="lazy"></button></figure></div></div><div class="pgnum">64</div></section>
+      <div class="progress" aria-hidden="true"><i id="prog"></i></div>
+    </div>
+  </div>
+  <nav class="bar" aria-label="投影片控制">
+    <a class="home" href="../" aria-label="所有演講">⌂ <span class="lbl">首頁</span></a>
+    <button type="button" id="prev" aria-label="上一張">← <span class="lbl">上一張</span></button>
+    <span class="count" id="count" aria-live="polite"></span>
+    <button type="button" id="next" aria-label="下一張"><span class="lbl">下一張</span> →</button>
+    <span class="title" id="cur-title"></span>
+    <button type="button" id="ov-btn" aria-label="顯示所有投影片">投影片列表</button>
+    <button type="button" class="opt" id="fs-btn" aria-label="切換全螢幕">全螢幕</button>
+  </nav>
+</div>
+
+<div class="overview" id="overview" hidden>
+  <div class="ov-head"><h2>女性做為「解方」？</h2><span class="ov-actions"><a class="ov-home" href="../">⌂ 所有演講</a><button type="button" id="ov-close">關閉</button></span></div>
+  <ol class="ov-list" id="ov-list"></ol>
+  <p class="ov-note">按鍵：→ 或空白鍵下一張、← 上一張、Home／End 第一張／最後一張、G 投影片列表、F 全螢幕、H 回到所有演講。點圖片可放大。 </p>
+</div>
+
+<dialog class="lb" id="lightbox" aria-label="放大的圖片">
+  <button type="button" class="x" id="lb-close">關閉</button>
+  <img id="lb-img" alt="">
+  <p id="lb-cap"></p>
+</dialog>
+
+<script>
+(() => {
+  const TITLES = ["女性做為「解方」？全球發展、營養政治與菲律賓的農食創新", "研究背景", "照片：營養研討會現場", "Five agrifood approaches to addressing malnutrition（五種針對營養不良的農業取徑/案例）", "農業發展 ⇄ 膳食營養", "The rise of nutrition-sensitive agriculture", "MDG ➔ SDG", "照片：營養研討會現場（回到開場）", "菲律賓營養治理世界裡的女性", "這次分享的核心問題：女性在這個營養治理世界裡的角色？", "照片：田野", "在菲律賓的田野", "Five agrifood approaches to addressing malnutrition（五種針對營養不良的農業取徑/案例）", "田野地圖", "各時期的問題與農食取徑", "The Problem-Solution Analytical Framework", "The Problem-Solution Analytical Framework：沒有性別視角的分析", "專書寫作", "專書寫作：女性做為解方？", "女性做為解方？", "女性做為「解方」的四種形式", "四種形式的共同點", "Kimura、Yates-Doerr、Pentecost", "在我的研究中的這些解方，和女性的關聯是什麼？", "Problem-solution constellation", "從歷史上來看", "讓我們從一個歷史案例說起：1880年代~1960年代的腳氣病", "腳氣病的症狀", "重商主義 ➔ 殖民帝國間的貿易自由化", "1882年第一次腳氣病爆發", "腳氣病、白米、糙米與維生素", "1880s – 1950s：腳氣病與並存的解方（1）", "1880s – 1950s：腳氣病與並存的解方（2）", "1880s – 1950s：腳氣病與並存的解方（3）", "1880s – 1950s：腳氣病與並存的解方（4）", "Gota de Leche", "María Orosa", "1880s – 1950s：腳氣病與並存的解方（5）", "1880s – 1950s：腳氣病與並存的解方（6）", "Rice Enrichment in the Philippines", "The team of the Rice Enrichment Experiment", "菲律賓的營養治理", "1880s – 1950s：腳氣病與並存的解方（7）", "1880s – 1950s：腳氣病與並存的解方（8）", "和女性的連結：三種不同的歷史發展", "和女性的連結：三種不同的歷史發展", "強化稻米", "和女性的連結：三種不同的發展", "school gardening", "和女性的連結：三種不同的發展", "糙米飲食推廣", "照片：糙米推廣活動", "和女性的連結：三種不同的發展", "更關鍵的問題：為什麼以「改變既有性別權力結構」為目標的解方不容易存在？", "The Problem-Solution Analytical Framework", "共享的基礎設施", "界定問題的基礎設施", "界定問題的基礎設施：全國營養調查", "支持解方發展的基礎設施", "支持解方發展的基礎設施：社會科學研究者", "動員行動者貢獻解方的基礎設施", "動員行動者貢獻解方的基礎設施：情感與動員", "結語", "感謝聆聽～"];
+  const root = document.documentElement, stage = document.getElementById('stage'), vp = document.getElementById('viewport');
+  const slides = [...stage.querySelectorAll('.slide')], N = slides.length;
+  let cur = 0;
+
+  function layout() {
+    const r = vp.getBoundingClientRect();
+    const portrait = r.width / Math.max(r.height, 1) < 0.85;
+    root.classList.toggle('portrait', portrait);
+    const W = portrait ? 720 : 1280, H = portrait ? 1180 : 720;
+    const s = Math.min(r.width / W, r.height / H);
+    stage.style.transform = `translate(${-W * s / 2}px, ${-H * s / 2}px) scale(${s})`;
+    fit(slides[cur]);
+  }
+  function fit(sl) {
+    sl.querySelectorAll('.txt').forEach(t => {
+      t.style.removeProperty('--fs');
+      let fs = parseFloat(getComputedStyle(t).getPropertyValue('--fs')) || 26;
+      let guard = 0;
+      while (t.scrollHeight > t.clientHeight + 1 && fs > 13 && guard++ < 40) { fs -= 1; t.style.setProperty('--fs', fs + 'px'); }
+    });
+  }
+  function show(i, anim = true) {
+    i = Math.max(0, Math.min(N - 1, i));
+    slides[cur].hidden = true; slides[cur].classList.remove('in');
+    cur = i;
+    const sl = slides[cur];
+    sl.hidden = false;
+    if (anim) { void sl.offsetWidth; sl.classList.add('in'); }
+    fit(sl);
+    document.getElementById('count').textContent = `${cur + 1} / ${N}`;
+    document.getElementById('cur-title').textContent = TITLES[cur];
+    document.getElementById('prog').style.width = ((cur + 1) / N * 100) + '%';
+    document.getElementById('prev').disabled = cur === 0;
+    document.getElementById('next').disabled = cur === N - 1;
+    sl.querySelectorAll('img[loading="lazy"]').forEach(im => im.loading = 'eager');
+    (slides[cur + 1] || sl).querySelectorAll('img[loading="lazy"]').forEach(im => im.loading = 'eager');
+    try { history.replaceState(null, '', '#' + (cur + 1)); } catch (e) {}
+  }
+  const next = () => show(cur + 1), prev = () => show(cur - 1);
+  document.getElementById('next').addEventListener('click', next);
+  document.getElementById('prev').addEventListener('click', prev);
+
+  const ov = document.getElementById('overview'), list = document.getElementById('ov-list');
+  TITLES.forEach((t, i) => {
+    const li = document.createElement('li');
+    if (slides[i].classList.contains('k-section') || slides[i].classList.contains('k-cover')) li.className = 'is-part';
+    const b = document.createElement('button'); b.type = 'button';
+    b.innerHTML = `<b>${i + 1}</b><span></span>`; b.querySelector('span').textContent = t;
+    b.addEventListener('click', () => { closeOv(); show(i); });
+    li.appendChild(b); list.appendChild(li);
+  });
+  function openOv() { ov.hidden = false; list.querySelectorAll('button').forEach((b, i) => b.classList.toggle('cur', i === cur)); list.children[cur].querySelector('button').focus(); }
+  function closeOv() { ov.hidden = true; }
+  document.getElementById('ov-btn').addEventListener('click', openOv);
+  document.getElementById('ov-close').addEventListener('click', closeOv);
+
+  document.getElementById('fs-btn').addEventListener('click', async () => {
+    try { if (document.fullscreenElement) await document.exitFullscreen(); else await root.requestFullscreen(); } catch (e) {}
+  });
+
+  const dlg = document.getElementById('lightbox'), lbImg = document.getElementById('lb-img'), lbCap = document.getElementById('lb-cap');
+  stage.addEventListener('click', e => {
+    const z = e.target.closest('.zoom'); if (!z) return;
+    lbImg.src = z.dataset.src; lbImg.alt = z.querySelector('img').alt; lbCap.innerHTML = z.dataset.cap;
+    if (dlg.showModal) dlg.showModal();
+  });
+  document.getElementById('lb-close').addEventListener('click', () => dlg.close());
+  dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+
+  document.addEventListener('keydown', e => {
+    if (dlg.open || e.altKey || e.ctrlKey || e.metaKey) return;
+    if (!ov.hidden) { if (e.key === 'Escape' || e.key === 'g' || e.key === 'G') closeOv(); return; }
+    const k = e.key;
+    if (k === 'ArrowRight' || k === 'PageDown' || k === ' ' || k === 'ArrowDown') { e.preventDefault(); next(); }
+    else if (k === 'ArrowLeft' || k === 'PageUp' || k === 'ArrowUp') { e.preventDefault(); prev(); }
+    else if (k === 'Home') show(0);
+    else if (k === 'End') show(N - 1);
+    else if (k === 'g' || k === 'G') openOv();
+    else if (k === 'f' || k === 'F') document.getElementById('fs-btn').click();
+    else if (k === 'h' || k === 'H') location.href = '../';
+  });
+  let tx = null, ty = null;
+  vp.addEventListener('touchstart', e => { tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
+  vp.addEventListener('touchend', e => {
+    if (tx === null) return;
+    const dx = e.changedTouches[0].clientX - tx, dy = e.changedTouches[0].clientY - ty;
+    if (Math.abs(dx) > 50 && Math.abs(dx) > Math.abs(dy) * 1.5) (dx < 0 ? next : prev)();
+    tx = null;
+  });
+
+  const fromHash = () => { const n = parseInt((location.hash || '').slice(1), 10); return n >= 1 && n <= N ? n - 1 : null; };
+  window.addEventListener('hashchange', () => { const n = fromHash(); if (n !== null && n !== cur) show(n); });
+  new ResizeObserver(layout).observe(vp);
+  show(fromHash() ?? 0, false);
+  layout();
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => fit(slides[cur]));
+})();
+</script>
+</body>
+</html>
