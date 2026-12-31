@@ -231,6 +231,9 @@ dialog.lb .x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px);
 .zoomer { flex: 1; min-width: 0; min-height: 0; position: relative; overflow: hidden; background: var(--panel); cursor: grab; touch-action: none; user-select: none; }
 .zoomer.drag { cursor: grabbing; }
 .zoomer img { position: absolute; left: 0; top: 0; max-width: none; transform-origin: 0 0; }
+.zoomer.embed { cursor: default; touch-action: auto; }
+.zoomer iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.on-embed .z-tools, .on-embed .z-hint, .k-zoom.on-embed .pgnum { display: none; }
 .k-zoom .pgnum { background: var(--bg); border-radius: 3px; padding: 4px 7px; right: 16px; bottom: 12px; }
 .portrait .k-zoom { flex-direction: column; padding: 0; }
 .portrait .z-side { flex: none; padding: 36px 44px 24px; border-right: 0; border-bottom: 1px solid var(--line); gap: 12px; }
@@ -272,11 +275,11 @@ dialog.lb .x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px);
     <div class="stage" id="stage">
 <section class="slide k-cover" id="s1" data-n="1" aria-roledescription="slide" aria-label="1 / 8" hidden><div class="cover-in"><div class="eyebrow">中研院台史所環境史讀書會</div><h1><span class="en">Unmaking Botany</span><span class="en2">Science &amp; Vernacular Knowledge in the Colonial Philippines</span><span class="zh">導讀</span></h1><div class="byline"><strong>江順楠</strong><span>國立政治大學創新國際學院</span><span>1/4/2027</span></div></div><figure class="plate"><img src="img/plate.webp" alt=""><figcaption>sampaguita（<i>Jasminum sambac</i>），Blanco, <i>Flora de Filipinas</i>。Wikimedia Commons，公有領域</figcaption></figure><div class="pgnum">1</div></section>
 <section class="slide k-content bio" id="s2" data-n="2" aria-roledescription="slide" aria-label="2 / 8" hidden><header class="s-head"><div class="s-label">作者</div><h2>Kathleen Cruz Gutierrez</h2></header><div class="s-body l-split"><div class="txt"><ul><li>加州大學聖塔克魯茲分校（UC Santa Cruz）歷史系副教授</li><li>加州大學柏克萊分校南亞與東南亞研究博士，兼修科技與社會研究（STS）</li><li>研究領域：菲律賓史、東南亞研究、科技與社會研究、植物科學史、農業移工</li><li><i>Unmaking Botany</i>（Duke University Press, 2025）是第一本專書</li><li>目前參與 Watsonville is in the Heart 計畫，與社區一起保存加州 Pajaro Valley 第一代菲律賓農工的故事</li></ul><p class="small">資料來源：<a href="https://history.ucsc.edu/research/research-specialties/?directoryprofilecruzid=kgutie20" target="_blank" rel="noopener">UC Santa Cruz 歷史系</a>、<a href="https://cstms.berkeley.edu/book-launch-unmaking-botany-kathleen-cruz-gutierrez" target="_blank" rel="noopener">UC Berkeley CSTMS</a>（2026 年 12 月 31 日查閱）</p></div><div class="figs" style="--c:1;--r:1" data-n="1"><figure><button class="zoom" type="button" data-src="img/author.webp" data-cap="照片：UC Santa Cruz 歷史系" aria-label="放大圖片"><img src="img/author.webp" width="250" height="250" alt="照片：UC Santa Cruz 歷史系" loading="lazy"></button><figcaption>照片：UC Santa Cruz 歷史系</figcaption></figure></div></div><div class="pgnum">2</div></section>
-<section class="slide k-zoom" id="s3" data-n="3" aria-roledescription="slide" aria-label="3 / 8" hidden><div class="z-side"><h2>書頁</h2></div><div class="pending">書頁照片待補</div><div class="pgnum">3</div></section>
+<section class="slide k-zoom" id="s3" data-n="3" aria-roledescription="slide" aria-label="3 / 8" hidden><div class="z-side"><h2>書頁</h2><div class="z-tools"><button type="button" data-z="in" aria-label="放大">＋</button><button type="button" data-z="out" aria-label="縮小">－</button><button type="button" data-z="reset">還原</button></div><p class="z-hint">滾輪或雙指縮放，拖曳移動，點兩下放大。</p><p class="z-note"><i>Unmaking Botany</i>，導論，頁 2</p></div><div class="zoomer" data-w="2536" data-h="4080"><img src="img/bookpage.webp" alt="書頁 " draggable="false"></div><div class="pgnum">3</div></section>
 <section class="slide k-content defn" id="s4" data-n="4" aria-roledescription="slide" aria-label="4 / 8" hidden><header class="s-head"><div class="s-label">核心概念</div><h2>Sovereign vernaculars</h2></header><div class="s-body l-text"><div class="txt"><blockquote><p>“insight into plants that made and unmade the science”</p><cite>Gutierrez 2025: 2</cite></blockquote><div class="cards" style="--n:3"><div class="card"><h3>Vernacular</h3><div class="c-body"><p>人們認識植物、傳達這些認識的各種方式。不只是拉丁學名以外的俗名，也包括圖像、寫作、材料的操作、身體知識、宇宙觀和儀式。</p></div><p class="c-note">頁 18–19</p></div><div class="card"><h3>Sovereign</h3><div class="c-body"><p>有兩層意思：一是帝國植物學的主宰地位，要靠 vernacular 滋養；二是 vernacular 自身的主權。</p></div><p class="c-note">頁 21</p></div><div class="card"><h3>Made / unmade</h3><div class="c-body"><p>這些知識推進了植物學的目標，也同時挑戰它的準則。</p></div><p class="c-note">頁 21</p></div></div></div></div><div class="pgnum">4</div></section>
 <section class="slide k-content" id="s5" data-n="5" aria-roledescription="slide" aria-label="5 / 8" hidden><header class="s-head"><h2>各章介紹</h2></header><div class="s-body l-text"><div class="txt"><div class="pending">各章介紹表格待補</div></div></div><div class="pgnum">5</div></section>
 <section class="slide k-zoom" id="s6" data-n="6" aria-roledescription="slide" aria-label="6 / 8" hidden><div class="z-side"><h2>各章關係示意圖</h2></div><div class="pending">手繪示意圖待補</div><div class="pgnum">6</div></section>
-<section class="slide k-zoom" id="s7" data-n="7" aria-roledescription="slide" aria-label="7 / 8" hidden><div class="z-side"><h2>菲律賓地圖</h2><div class="z-tabs"><button type="button" data-tab="0" aria-pressed="true">當代</button><button type="button" data-tab="1" aria-pressed="false">1900 年</button></div><div class="z-tools"><button type="button" data-z="in" aria-label="放大">＋</button><button type="button" data-z="out" aria-label="縮小">－</button><button type="button" data-z="reset">還原</button></div><p class="z-hint">滾輪或雙指縮放，拖曳移動，點兩下放大。</p><p class="z-note">自製地圖。省界：NAMRIA、PSA、OCHA（2020），取自 <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a>，CC BY 3.0 IGO；城市：<a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>，CC BY 4.0；地形：Terrain Tiles（Mapzen、AWS）</p><p class="z-note" hidden>Mapa General，José Algué 編，<i>Atlas of the Philippine Islands</i>（Washington, 1900）。<a href="https://commons.wikimedia.org/wiki/File:Philippine_Islands_-_1899_political_map.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>，公有領域</p></div><div class="zoomer" data-w="3750" data-h="6262"><img src="img/map_modern.webp" alt="菲律賓地圖 當代" draggable="false"></div><div class="zoomer" data-w="3826" data-h="4600" hidden><img src="img/map.webp" alt="菲律賓地圖 1900 年" draggable="false"></div><div class="pgnum">7</div></section>
+<section class="slide k-zoom" id="s7" data-n="7" aria-roledescription="slide" aria-label="7 / 8" hidden><div class="z-side"><h2>菲律賓地圖</h2><div class="z-tabs"><button type="button" data-tab="0" aria-pressed="true">Google</button><button type="button" data-tab="1" aria-pressed="false">地形</button><button type="button" data-tab="2" aria-pressed="false">1900 年</button></div><div class="z-tools"><button type="button" data-z="in" aria-label="放大">＋</button><button type="button" data-z="out" aria-label="縮小">－</button><button type="button" data-z="reset">還原</button></div><p class="z-hint">滾輪或雙指縮放，拖曳移動，點兩下放大。</p><p class="z-note">Google 地圖，需要網路。點兩下放大，Ctrl＋滾輪縮放，拖曳移動。滑鼠移出地圖後，方向鍵恢復翻頁。</p><p class="z-note" hidden>自製地圖。省界：NAMRIA、PSA、OCHA（2020），取自 <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener">geoBoundaries</a>，CC BY 3.0 IGO；城市：<a href="https://www.geonames.org/" target="_blank" rel="noopener">GeoNames</a>，CC BY 4.0；地形：Terrain Tiles（Mapzen、AWS）</p><p class="z-note" hidden>Mapa General，José Algué 編，<i>Atlas of the Philippine Islands</i>（Washington, 1900）。<a href="https://commons.wikimedia.org/wiki/File:Philippine_Islands_-_1899_political_map.jpg" target="_blank" rel="noopener">Wikimedia Commons</a>，公有領域</p></div><div class="zoomer embed"><iframe data-src="https://www.google.com/maps?ll=12.4,122.6&amp;z=6&amp;t=m&amp;hl=zh-TW&amp;output=embed" title="菲律賓地圖 Google" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe></div><div class="zoomer" data-w="3750" data-h="6262" hidden><img src="img/map_modern.webp" alt="菲律賓地圖 地形" draggable="false"></div><div class="zoomer" data-w="3826" data-h="4600" hidden><img src="img/map.webp" alt="菲律賓地圖 1900 年" draggable="false"></div><div class="pgnum">7</div></section>
 <section class="slide k-content" id="s8" data-n="8" aria-roledescription="slide" aria-label="8 / 8" hidden><header class="s-head"><h2>Science made / unmade</h2></header><div class="s-body l-text"><div class="txt"><div class="pending">內容待補</div></div></div><div class="pgnum">8</div></section>
       <div class="progress" aria-hidden="true"><i id="prog"></i></div>
     </div>
@@ -394,6 +397,14 @@ dialog.lb .x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px);
     else if (k === 'h' || k === 'H') location.href = '../';
   });
   stage.querySelectorAll('.zoomer').forEach(el => {
+    const fr = el.querySelector('iframe');
+    if (fr) {  // 外部地圖：翻到這頁才載入；滑鼠離開地圖就把鍵盤還給投影片
+      const sl = el.closest('.slide'), all = zooms.get(sl)?.all || [], no = () => {};
+      all.push({ el, mid: no, reset: no, paint: () => { if (!fr.src) fr.src = fr.dataset.src; } });
+      const act = () => all.find(z => !z.el.hidden);
+      zooms.set(sl, { all, paint: () => { sl.classList.toggle('on-embed', act().el.classList.contains('embed')); act().paint(); }, mid: f => act().mid(f), reset: () => act().reset() });
+      return;
+    }
     const im = el.querySelector('img'), nw = +el.dataset.w, nh = +el.dataset.h, st = { k: 1, x: 0, y: 0, b: 1 };
     const paint = () => {
       const W = el.clientWidth, H = el.clientHeight; if (!W) return;
@@ -414,7 +425,7 @@ dialog.lb .x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px);
     const sl = el.closest('.slide'), all = zooms.get(sl)?.all || [];
     all.push({ el, paint, mid, reset });
     const act = () => all.find(z => !z.el.hidden);
-    zooms.set(sl, { all, paint: () => act().paint(), mid: f => act().mid(f), reset: () => act().reset() });
+    zooms.set(sl, { all, paint: () => { sl.classList.toggle('on-embed', act().el.classList.contains('embed')); act().paint(); }, mid: f => act().mid(f), reset: () => act().reset() });
     el.addEventListener('wheel', e => { e.preventDefault(); const [x, y] = local(e.clientX, e.clientY); zoomAt(Math.exp(-Math.max(-120, Math.min(120, e.deltaY)) * .0022), x, y); }, { passive: false });
     el.addEventListener('dblclick', e => { const [x, y] = local(e.clientX, e.clientY); zoomAt(2.2, x, y); });
     const pts = new Map();
@@ -440,6 +451,8 @@ dialog.lb .x { position: fixed; top: calc(env(safe-area-inset-top, 0px) + 12px);
       z.paint();
     }));
   });
+
+  document.addEventListener('mouseover', e => { const a = document.activeElement; if (a?.tagName === 'IFRAME' && e.target !== a) { a.blur(); window.focus(); } });
 
   let tx = null, ty = null;
   vp.addEventListener('touchstart', e => { if (e.touches.length > 1) { tx = null; return; } tx = e.touches[0].clientX; ty = e.touches[0].clientY; }, { passive: true });
